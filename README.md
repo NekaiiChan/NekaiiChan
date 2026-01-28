@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Neko
 
-<!--
-**NekaiiChan/NekaiiChan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I'm a student who enjoys learning about programming and game development.  
+I'm still learning, but I like experimenting, building small projects, and improving step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+- 🐍 **Python** — basic knowledge (scripts, logic, small projects)
+- 🌐 **HTML** — basic to intermediate (structure, simple pages)
+- ❌ **No JavaScript (yet)**
+
+## 🎯 What I'm Doing
+- Learning programming fundamentals  
+- Working on small personal projects  
+- Exploring game development and creative ideas
+
+## 📚 Currently Learning
+- Improving my Python skills  
+- Writing cleaner HTML  
+- Understanding how projects are structured
+
+## 📫 Contact
+Feel free to check my repositories or follow my progress here on GitHub!
+
+---
+
+⭐ Thanks for visiting my profile!
